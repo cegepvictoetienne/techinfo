@@ -2,6 +2,7 @@
 :root {
   --cal-color-day: rgb(251, 246, 239);
   --cal-Alexandre: #394a51;
+  --cal-Cirine: #394a51;
   --cal-Etienne: #7fa99b;
   --cal-Francois: #fdc57b;
   --cal-Frederik: #394a51;
@@ -182,6 +183,11 @@
 .Alexandre {
   background-color: var(--cal-Alexandre);
 }
+
+.Cirine {
+  background-color: var(--cal-Cirine);
+}
+
 .Etienne {
   background-color: var(--cal-Etienne);
 }
